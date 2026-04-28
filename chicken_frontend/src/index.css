@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body, input, button, textarea, select {
+    font-family: 'Outfit', sans-serif;
+  }
+
+  body {
+    @apply bg-transparent text-slate-900 font-sans antialiased;
+  }
+} 
+
+@layer components {
+  .glass-card {
+    @apply bg-white/80 backdrop-blur-md border border-white/20 shadow-xl rounded-2xl;
+  }
+  
+  .btn-primary {
+    @apply bg-primary hover:bg-primary-hover text-white font-semibold py-3 px-6 rounded-xl transition-all active:scale-95 flex items-center gap-2 shadow-lg shadow-green-200;
+  }
+
+  .nav-link {
+    @apply flex items-center gap-2 px-4 py-2 rounded-full transition-all text-slate-500 hover:bg-slate-100 font-medium;
+  }
+
+  .nav-link.active {
+    @apply bg-primary text-white shadow-md shadow-green-100 hover:bg-primary;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-slate-100;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-300 rounded-full hover:bg-slate-400;
+}
